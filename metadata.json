@@ -1,0 +1,6 @@
+{
+  "name": "rspVOKALmix",
+  "description": "Professional vocal mixing studio and preset control with YouTube backing tracks",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
